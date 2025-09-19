@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp">
+
+    <ImageView
+        android:id="@+id/imgProfile"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_centerHorizontal="true"
+        android:src="@mipmap/ic_launcher"
+        android:layout_marginBottom="15dp"
+        android:scaleType="centerCrop"
+        android:background="@android:color/darker_gray"
+        android:contentDescription="Profile Picture" />
+
+    <Button
+        android:id="@+id/btnChooseImage"
+        android:text="Choose Image"
+        android:layout_below="@id/imgProfile"
+        android:layout_centerHorizontal="true"
+        style="@style/CustomButton"
+        android:layout_marginTop="10dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <EditText
+        android:id="@+id/etFullName"
+        style="@style/CustomEditText"
+        android:hint="Full Name"
+        android:layout_below="@id/btnChooseImage"
+        android:layout_width="match_parent"
+        style="@style/CustomEditText"
+        android:layout_height="wrap_content" />
+
+    <EditText
+        android:id="@+id/etCourse"
+        style="@style/CustomEditText"
+        android:hint="Course, Yr and Sec"
+        android:layout_below="@id/etFullName"
+        style="@style/CustomEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <EditText
+        android:id="@+id/etDepartment"
+        style="@style/CustomEditText"
+        android:hint="Department"
+        android:layout_below="@id/etCourse"
+        style="@style/CustomEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <Button
+        android:id="@+id/btnSaveShow"
+        style="@style/CustomButton"
+        android:text="Save and Show Profile"
+        android:layout_below="@id/etDepartment"
+        style="@style/CustomButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+</RelativeLayout>

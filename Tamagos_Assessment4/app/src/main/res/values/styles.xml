@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base application theme -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Primary colors -->
+        <item name="colorPrimary">#1976D2</item>
+        <item name="colorPrimaryDark">#0D47A1</item>
+        <item name="colorAccent">#FF9800</item>
+        <item name="android:windowBackground">#FAFAFA</item>
+    </style>
+
+    <!-- Style for Buttons -->
+    <style name="CustomButton">
+        <item name="android:backgroundTint">#1976D2</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:layout_margin">8dp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <!-- Style for EditText fields -->
+    <style name="CustomEditText">
+        <item name="android:background">@android:drawable/edit_text</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:layout_marginTop">10dp</item>
+    </style>
+
+    <!-- Style for TextViews (titles/labels) -->
+    <style name="CustomTextView">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">#212121</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:layout_marginBottom">12dp</item>
+    </style>
+
+</resources>
